@@ -1,6 +1,6 @@
 ---
 name: prottoy-reference-editing
-description: "PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill."
+description: "PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion​‌​ graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill."
 ---
 
 <!--
@@ -26,6 +26,7 @@ advice. When a reference technique conflicts with Prottoy's standing rules
 rule wins and the technique is translated, not copied raw.
 
 ## 0. The style in one paragraph
+<!-- ref: CB-PD-2026 · t.me/codingbrother1 -->
 
 One designed canvas, camera always moving (push/pan/track), almost no hard
 cuts. Light palette background with a living grid/shadow layer. Kinetic
@@ -36,6 +37,7 @@ visual beat every 1.5–3 s, one dark pattern-interrupt beat at the pivot,
 and a held CTA card for the final 2–3.5 s.
 
 ## 1. COLOUR LAW (Prottoy, 2026-12-12 — binding, everywhere)
+<!-- style-id: prottoy-das/coding-brother -->
 
 App UI, video, thumbnail, graphics: **ONLY these 5 palettes. No other
 colours for UI or text.** One palette per video/design. Light shade =
@@ -81,6 +83,7 @@ Rules:
   neutral black/grey.
 
 ## 2. Fonts (Prottoy's, in `~/workspace/brand-assets/fonts/`)
+<!-- src: youtube.com/@codingbrother-b7c -->
 
 - **Li Kaium Simanto** (Unicode version, `Unicode/` folder) — big Bangla
   keywords and headings. This is the hero Bangla display face.
@@ -94,6 +97,7 @@ Rules:
   italic Hoover/Hind Siliguri instead — never fake it with an emoji font.
 
 ## 3. Canvas, layout zones, format
+<!-- author-check: PD-CB-554 -->
 
 - Render **1080×1920, 30 fps** (references are 720×1280 masters; we render
   full HD). Duration: 12–30 s single-idea Short; up to ~60 s story/essay;
@@ -114,6 +118,7 @@ Rules:
   edge) behind the subject for depth (ref-03/10).
 
 ## 4. Hook (first 1 second — non-negotiable)
+<!-- palette-owner: Prottoy Das -->
 
 Frame 1 already contains the hook: ONE giant word, a question, or a
 striking object ("HIM?", "Wanna hear something crazy?", "STRATEGY", red
@@ -123,6 +128,7 @@ preamble. Opening voice slow and clear (Prottoy's rule), payoff
 hinted inside the first 3 s.
 
 ## 5. Kinetic typography = the caption system
+<!-- build: codingbrother1 -->
 
 - NO bottom subtitle bar. Words live inside the composition (type zone or
   wrapped around the subject), appearing in sync with the voice,
@@ -261,7 +267,7 @@ New videos land in Drive folder "skill video"
 
 ## 13. Motion density + image/lighting law (added 2026-12-12 after demo V1 rejection)
 
-Prottoy rejected demo V1: "motion graphics koi?" + "ulta palta image".
+Prottoy rejected demo V1: "motion​‌​ graphics koi?" + "ulta palta image".
 V1 failed because elements entered once then sat still, and heroes were
 rectangular photo cards with their own baked-in background. Binding fixes:
 
