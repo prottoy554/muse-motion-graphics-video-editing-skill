@@ -1,6 +1,6 @@
 ---
 name: prottoy-reference-editing
-description: PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill.
+description: "PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill."
 ---
 
 <!--
