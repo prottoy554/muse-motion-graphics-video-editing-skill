@@ -1,13 +1,15 @@
 # Muse Motion Graphics Video Editing Skill
 
 Premium video editing skill for Muse AI: motion graphics, kinetic typography,
-human-first images, colour palettes, premium fonts and window-light lighting.
-Make premium Shorts and explainer videos with Muse.
+cartoon item characters, colour palettes, premium fonts and window-light
+lighting. Make premium Shorts and explainer videos with Muse.
 
 Keywords: Muse video editing, motion graphics skill, AI video editing,
 kinetic typography, premium Shorts editing, faceless video editing.
 
-See [SKILL.md](SKILL.md) for the full skill.
+See [SKILL.md](SKILL.md) for the full skill, and
+[ANALYSIS-DEEP.md](ANALYSIS-DEEP.md) for the frame-by-frame deep analysis of
+the 14 reference videos (updated 2026-12-13).
 
 Free to use — credit is required (see [LICENSE](LICENSE)).
 

@@ -1,9 +1,7 @@
 ---
 name: prottoy-reference-editing
-description: "PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill."
+description: PREMIUM MASTER editing style derived from Prottoy's 14 reference videos (Drive "skill video" folder, analyzed 2026-12-12; report ~/workspace/skill-videos/ANALYSIS.md, videos+contact sheets in ~/workspace/skill-videos/). Use for ALL of Prottoy's faceless Shorts/explainers, thumbnails and motion graphics unless he directs otherwise. Binding: ONLY his 5 colour palettes (UI + text colours from those codes only, one palette per design), his fonts (Orbitron/Hoover/Li Kaium Simanto/Hind Siliguri), Helio voice only, light premium cinematic + cartoon, fresh music every video, SFX everywhere no gap >3s, never reuse a clip/image, real images only, privacy blur rules. His direct instructions override this skill.
 ---
-
-
 
 # Prottoy Reference Editing — Premium Master Skill
 
@@ -83,7 +81,7 @@ Rules:
   "fame", "Branding", "else will"); if no script face is loaded, use
   italic Hoover/Hind Siliguri instead — never fake it with an emoji font.
 
-## 3. Canvas, layout zones, format
+## 3. Canvas‌‌‌‍‌‌‌‍‌‌‌‌‌‌‌‍‌‍‍‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‌‍‌‌‍‍‌‌‍‍‌‍‌‍‌‍‌‍‌‍‍‍‌‌‌‍‌‌, layout zones, format
 
 - Render **1080×1920, 30 fps** (references are 720×1280 masters; we render
   full HD). Duration: 12–30 s single-idea Short; up to ~60 s story/essay;
@@ -94,7 +92,7 @@ Rules:
 - Zones: furniture strip y 60–180 (channel/HUD/barcode, small);
   type zone y 220–780 (lead-in + keyword); hero zone y 720–1480 (cutout /
   card / character); footer/CTA zone y 1520–1700.
-- Background is a design​​‌​​‌‌​‌‌​‌‌​‌​‌​​‌​​‌​​​​‌‌‌‌‌​‌​‌​​‌​​‌​‌ed, living layer, never flat: palette-light base +
+- Background is a designed, living layer, never flat: palette-light base +
   graph-paper or diamond grid in ghost shade (ref-01/02/14), soft
   window-light shadow drift, gentle vignette, dashed arcs/orbit lines,
   corner HUD marks (+, tiny labels), barcode/footer strip. Organic blob/
@@ -112,7 +110,7 @@ intro, no fade from black, no empty establishing shot, no greeting
 preamble. Opening voice slow and clear (Prottoy's rule), payoff
 hinted inside the first 3 s.
 
-## 5. Kinetic typography​‌‌‌‌‌‌​‌‌‌​‌‌‌‌‌​‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌ = the caption system
+## 5. Kinetic typography‍‌‌‌‍‌‍‌‍‍‌‌‍‍‌‍‍‍‍‌‍‍‍‌‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‍‍‍‌‍‍‍‌‍‌‍‌‍‌‍‍‍‌‍‍‌‍ = the caption system
 
 - NO bottom subtitle bar. Words live inside the composition (type zone or
   wrapped around the subject), appearing in sync with the voice,
@@ -137,7 +135,7 @@ hinted inside the first 3 s.
 - **One hero per beat:** real photo / 3D-object cutout with soft palette
   shadow (statue, chess piece, watch, phone, product, logo, character),
   centred or lower-third, slow push-in (scale +5–10% over the beat) or
-  gentle rotate/float. Fresh downloaded media every video​​‌‌‌‌​‌​​‌​‌‌​‌‌​​‌‌​‌​‌‌‌‌‌‌​‌‌​‌‌​​‌‌​‌​​; never reuse
+  gentle rotate/float. Fresh downloaded media every video; never reuse
   the same clip/image twice in one video (hero bookend start/end is the
   only allowed repeat) and never reuse last video's media.
 - **Real images only** — no glyph/SVG/emoji substitutes (ref-11's emoji
@@ -147,7 +145,7 @@ hinted inside the first 3 s.
   (paper-clip/string motif for lists) — never full-screen.
 - **UI component kit (from ref-13, translated to palette):** pill/badge
   labels that expand ("my portfolio" → section title), surface cards with
-  soft shadow + 24–32 px radius stacked with parallax, progress/skill​‌‌​​‌​​​‌​‌‌​​‌‌‌‌‌​​​‌​​‌​​‌‌‌​​‌‌‌‌‌​​​‌​
+  soft shadow + 24–32 px radius stacked with parallax, progress/skill
   bars that fill left→right over ~600 ms, avatar circles + star rows for
   reviews/social proof, count-up numbers, phone-in-hands card with app
   icons + role label chip (ref-12 "Designer/Developer").
@@ -157,8 +155,9 @@ hinted inside the first 3 s.
   whole character moves (hands/feet), inner parts animate separately —
   never whole-image bob.
 - Persistent furniture across beats: footer name/channel strip, barcode,
+  corner marks. Telegram promo per standing rules, small.
 
-## 7. Pacing, motion‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌​‌‌​‌‌‌‌‌‌‌‌‌‌‌‌‌​, transitions (measured)
+## 7. Pacing, motion‌‌‍‍‍‌‌‍‍‌‌‌‍‌‍‍‌‌‍‌‍‌‍‌‍‌‍‌‍‌‌‍‍‌‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‌‍‌‍‌‌‌‍, transitions (measured)
 
 - **One-canvas continuous motion.** Hard cuts are rare: references run
   0–10 cuts/video, median ≈0.2 cuts/s (ref-12: 1, ref-13: 0, ref-14: 0).
@@ -195,6 +194,7 @@ hinted inside the first 3 s.
 ## 9. End card
 
 Final **2–3.5 s**: ONE held CTA card — comment keyword / DM / channel +
+Telegram (t.me/codingbrother1) per promo rules. Static
 hold, subtle zoom only, no new elements. Statement endings ("NOBODY else
 will", "Grateful For Your Time") count as CTA cards when paired with the
 promo furniture.
@@ -244,12 +244,12 @@ New videos land in Drive folder "skill video"
    (−40 dB, 0.7 s), 2 fps contact sheet into `sheets/`, inspect visually.
 3. Append findings to `~/workspace/skill-videos/ANALYSIS.md`; fold only
    genuinely new techniques into this skill (standing rules and the
-   colour‌‌​‌‌​‌​​‌‌​​​​​​​‌​‌​​‌‌‌​​​​​​​​​​​‌​‌​​‌‌ law always win over reference habits).
+   colour law‌‍‌‍‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‌‍‍‌‍‌‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‍‌‍‍‍‌‌‍‍‌‍‌‍‌‌‍‍‌‍‌ always win over reference habits).
 4. Report what the new references added/changed — never invent details
    not seen in frames or measured in audio. SFX type/music genre cannot
    be identified by measurement alone; say so when relevant.
 
-## 13. Motion density + image/lighting law (added 2026-12-12 after demo V1 rejection)
+## 13. Motion density‍‍‌‍‍‍‌‍‍‌‌‍‌‍‍‍‌‍‍‍‌‍‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‌‌‍‌‌‍‌‌‍‌‌‌‍‍‌‍‍‍‍‌‍‍‌‍ + image/lighting law (added 2026-12-12 after demo V1 rejection)
 
 Prottoy rejected demo V1: "motion graphics koi?" + "ulta palta image".
 V1 failed because elements entered once then sat still, and heroes were
@@ -262,7 +262,7 @@ rectangular photo cards with their own baked-in background. Binding fixes:
 - Every element has TWO motions: an entrance (250–400 ms, varied
   direction, spring overshoot) AND a continuous idle motion (float bob
   ±12–20 px, tilt ±2°, pulse scale ±1.5–3%, shimmer sweep, orbit rotate,
-  particle drift, grid drift, ghost-word slide, barcode/bar animation​​‌​​‌‌​​​‌​‌​‌‌​​​‌​‌​​‌​‌‌​‌​‌​‌‌​​​‌​‌​​​).
+  particle drift, grid drift, ghost-word slide, barcode/bar animation).
 - Kinetic type is per WORD (lead-in words stagger 3–4 frames, slide+rotate)
   and per LETTER for short English keywords (slam from above/below,
   elastic settle). Keyword: elastic spring (damping ~8.5) + rotation
@@ -310,7 +310,7 @@ rectangular photo cards with their own baked-in background. Binding fixes:
   (নতুন স্টাইলে, চৌদ্দটা ভিডিও, subscribe করো) use Hind Siliguri 600.
   Orbitron = English display/numbers, Hoover = small English labels.
 
-## 14. Premium​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ polish round (demo V3, 2026-12-12 — Prottoy approved V2, asked more)
+## 14. Premium polish round (demo V3, 2026-12-12 — Prottoy approved V2, asked more)
 - Heroes: photoreal-leaning 3D product/object cutouts (glossy materials, glass/chrome reflections, studio rim light) beat cute flat cartoon for "premium"; character only where the beat needs one. Prompt: plain solid light bg (easy rembg), upper-left light, no text.
 - Keyword motion: anticipation squash (~0.82 scale, 5 frames before) -> elastic slam -> shine sweep clipped to glyphs (background-clip:text gradient) -> living pulse. Marker highlight draws on (scaleX 0->1, origin left).
 - Fill every zone: no empty lower third. Filler UI kit: dancing waveform bars, self-drawing mini chart (stroke-dashoffset + pulsing end dot), orbiting label chips around hero (ellipse orbit, counter-rotate labels upright).
@@ -342,6 +342,32 @@ rectangular photo cards with their own baked-in background. Binding fixes:
    relevant technique from each (pipeline, captions, QC, upload pack) and
    note in production notes which skills were used.
 
+## 16. Deep re-analysis‌‍‍‍‍‍‍‍‌‌‍‌‌‍‍‌‌‌‍‌‌‌‍‍‌‌‍‌‍‍‍‌‍‍‍‌‍‌‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‌‍‌‌‌‍‌‌ 2026-12-13 (Prottoy order — binding additions)
+Full per-video frame-by-frame notes: `ANALYSIS-DEEP.md` in this folder
+(14 videos, 2 fps sheets inspected, cuts/durations measured). Key additions:
+- **One canvas + moving camera** (push/pan/track/zoom-past); cuts ≤~0.25/s.
+  Premium refs (05/13/12/07) have fewest cuts. Morph/whip/flash/split-wipe.
+- **Background designed**: grid (graph/dot/diamond) + drifting window-light
+  shadow + corner organic shapes cropped by frame + furniture (barcode,
+  microtext, + marks) + ghost word behind hero. Never flat, never static.
+- **Foreground layer mandatory**: particles (dust/money/sparkles) or blurred
+  props whipping past camera; 3 depth layers minimum.
+- **Metaphor per beat + assembly animation**: draw-on lines (heartbeat,
+  map, orbit), puzzle snap, highlight draw, bars fill, count-up, polaroid
+  string, disc stage. Fades alone are below bar.
+- **Type choreography**: tiny lead-in vs giant keyword (3–6×), stacked,
+  overlapping hero, inside shapes, travelling with camera; one serif-italic/
+  script emotional word per video. No bottom captions.
+- **List-build + recap**: items stay visible; recap frame + question/CTA.
+  Bookend motif returns; held CTA 2–3.5s.
+- **Design changes EVERY video** (Prottoy 2026-12-13): same language, new
+  palette (rotate his 5), new hero items/characters, new layout/metaphors.
+  Literal demo copy and box-type card graphics are REJECTED. Logos (app/
+  site/channel/any) small at side, animated, never big in centre.
+- Missing in current edits: camera choreography, ghost/furniture layers,
+  window-light drift, foreground particles, metaphor assembly, type-hero
+  overlap, list+recap, bookend. Fix these before claiming premium.
+
 ---
 
 ## Credit (do not remove)
@@ -351,4 +377,3 @@ This skill was created by **Prottoy Das (প্রত্যয় দাশ) —
 - YouTube: https://youtube.com/@codingbrother-b7c
 
 © 2026 Prottoy Das. All rights reserved. If you share this skill or make videos with it, keep this credit intact and mention Coding Brother.
-
